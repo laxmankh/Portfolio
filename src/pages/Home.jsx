@@ -1,9 +1,8 @@
 import React from "react";
 import Typewriter from "typewriter-effect";
 import "./Home.css";
-import resume from "../../public/images/Laxman_resume (5).pdf";
+import resume from "../../public/images/Laxman_resume.pdf";
 import Fade from "react-reveal/Fade";
-//import Resume from "./public/images/Laxman_resume.pdf";
 const Home = () => {
   // const [theme, setTheme] = useTheme();
   // //handle theme
@@ -22,7 +21,7 @@ const Home = () => {
   }
   return (
     <>
-      <div className="Main">
+      <div className="Main home-section">
         <div className="container-fluid home-container" id="home">
           <div className="container home-content">
             <Fade right>
@@ -56,7 +55,7 @@ const Home = () => {
                   style={{ padding: "7px" }}
                   className="btn btn-cv"
                   href={resume}
-                  download="resume.pdf"
+                  download="Laxman_Khandagale_Resume.pdf"
                 >
                   Resume
                 </a>

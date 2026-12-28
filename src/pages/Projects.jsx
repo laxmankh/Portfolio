@@ -20,8 +20,8 @@ const Projects = () => {
         </p>
         {/* card design */}
         <div className="row" id="ads">
-          <Fade right>
-            <div className="col-md-4">
+            <div className="col-12 col-sm-6 col-xl-4 mb-4">
+              <Fade right>
               <div className="card rounded">
                 <div className="card-image">
                   <span className="card-notify-badge">MERN stack</span>
@@ -49,8 +49,10 @@ const Projects = () => {
                   </a>
                 </div>
               </div>
+              </Fade>
             </div>
-            <div className="col-md-4">
+            <div className="col-12 col-sm-6 col-xl-4 mb-4">
+              <Fade right>
               <div className="card rounded">
                 <div className="card-image">
                   <span className="card-notify-badge">React</span>
@@ -75,8 +77,10 @@ const Projects = () => {
                   </a>
                 </div>
               </div>
+              </Fade>
             </div>
-            <div className="col-md-4">
+            <div className="col-12 col-sm-6 col-xl-4 mb-4">
+              <Fade right>
               <div className="card rounded">
                 <div className="card-image">
                   <span className="card-notify-badge">React</span>
@@ -105,8 +109,10 @@ const Projects = () => {
                   </a>
                 </div>
               </div>
+              </Fade>
             </div>
-            <div className="col-md-4 temp">
+            <div className="col-12 col-sm-6 col-xl-4 mb-4">
+              <Fade right>
               <div className="card rounded">
                 <div className="card-image">
                   <span className="card-notify-badge">React</span>
@@ -131,8 +137,8 @@ const Projects = () => {
                   </a>
                 </div>
               </div>
+              </Fade>
             </div>
-          </Fade>
         </div>
       </div>
     </>

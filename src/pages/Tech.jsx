@@ -20,8 +20,8 @@ const Tech = () => {
         <div>
           <div className="row">
             {TechstackList.map((tech) => (
-              <Fade left>
-                <div key={tech._id} className="col-md-3">
+              <div key={tech._id} className="col-6 col-md-4 col-xl-3">
+                <Fade left>
                   <div className="card m-2">
                     <div className="card-content">
                       <div className="card-body">
@@ -36,8 +36,8 @@ const Tech = () => {
                       </div>
                     </div>
                   </div>
-                </div>
-              </Fade>
+                </Fade>
+              </div>
             ))}
           </div>
         </div>

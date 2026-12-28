@@ -1,11 +1,9 @@
 .project {
   margin: 50px 0px;
-  margin-left: 140px;
 }
 
 .project hr {
   color: #138781;
-  width: 400px;
   margin: 10px auto;
 }
 
@@ -15,7 +13,7 @@
 }
 
 #ads {
-  margin: 30px 0px 30px 0px;
+  margin: 30px 0px;
 }
 
 #ads .card-notify-badge {
@@ -31,8 +29,9 @@
 }
 
 .project .card img {
-  height: 150px;
   width: 100%;
+  aspect-ratio: 16 / 9; /* same shape on every screen */
+  object-fit: cover;
 }
 
 .card-detail-badge {
@@ -46,9 +45,12 @@
 .card-image-overly {
   font-size: 20px;
 }
-.card-image-overly span {
-  display: inline-block;
-  margin-left: 5px;
+.card-image-overly {
+  display: flex;
+  flex-wrap: wrap; /* badges wrap instead of overflowing the card */
+  justify-content: center;
+  gap: 6px;
+  padding: 0 10px;
 }
 
 .project .card:hover {
@@ -83,19 +85,21 @@
   transition: all 0.5s ease;
   box-shadow: 12px 15px 20px 0px rgba(46, 61, 73, 0.15);
 }
-@media (max-width: 600px) {
-  .project {
-    margin: 0;
-    padding: 0;
-    margin-top: 50px;
-  }
-  .project hr {
-    width: 280px;
-  }
-  .project .card {
-    margin-top: 30px;
-  }
+#ads .card-image {
+  position: relative;
 }
-.temp {
-  margin-top: 22px;
+@media (max-width: 767.98px) {
+  .project {
+    margin: 50px 0 0;
+    padding: 0;
+  }
+  .project h2 {
+    font-size: 1.5rem;
+  }
+  #ads {
+    margin: 30px 0 0;
+  }
+  #ads .card-notify-badge {
+    left: 0;
+  }
 }

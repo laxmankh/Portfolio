@@ -8,15 +8,15 @@ const About = () => {
     <>
       <div className="about" id="about">
         <div className="row">
-          <div className="col-md-6 col-xl-6 col-lg-6 col-xs-12 about-img">
+          <div className="col-12 col-lg-6 about-img">
             <Jump>
               <img src={myimages} alt="profile_pic" />
             </Jump>
           </div>
-          <Jump>
-            <div className="col-md-6 col-xl-6 col-lg-6 col-xs-12 about-content">
+          <div className="col-12 col-lg-6 about-content">
+            <Jump>
               <h1>About me</h1>
-              <p>
+              <div className="about-text">
                 <h5>
                   {" "}
                   {/* As an IT Engineer, I specialize in creating visually appealing
@@ -36,9 +36,9 @@ const About = () => {
                   innovation, collaboration, and continuous learning to
                   contribute meaningfully from day one.
                 </h5>
-              </p>
-            </div>
-          </Jump>
+              </div>
+            </Jump>
+          </div>
         </div>
       </div>
     </>

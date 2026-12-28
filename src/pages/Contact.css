@@ -1,5 +1,4 @@
 .contact {
-  margin-left: 130px;
   margin-bottom: 60px;
   padding-top: 50px;
 }
@@ -10,14 +9,14 @@
 }
 
 .card2 {
-  margin: 0px 40px;
+  margin: 0px 20px;
 }
 
 .card1 .image {
   padding: 30px;
   margin-top: 30px;
-  height: 100%;
   width: 100%;
+  height: auto;
 }
 .border-line {
   border-right: 1px solid #e0e0e0;
@@ -81,11 +80,17 @@ button:focus {
 .connect h6 {
   cursor: pointer;
 }
-@media (max-width: 600px) {
+@media (max-width: 767.98px) {
   .contact {
-    margin: 0;
+    margin: 50px 0 30px;
     padding: 0;
-    margin-top: 50px;
+  }
+  .card1 .image {
+    padding: 15px;
+    margin-top: 0;
+  }
+  .border-line {
+    border-right: none;
   }
   .contact .card2 {
     margin: 0;

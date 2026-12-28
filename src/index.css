@@ -9,6 +9,35 @@
   box-sizing: border-box;
 }
 
+:root {
+  --sidebar-open: 200px;
+  --sidebar-closed: 90px;
+  --mobile-nav-height: 50px;
+}
+
+img {
+  max-width: 100%;
+}
+
+/* ===== PAGE CONTENT NEXT TO THE SIDEBAR ===== */
+.main-content {
+  min-height: 100vh;
+  overflow-x: hidden; /* slide-in animations must not cause sideways scroll */
+  transition: margin-left 0.3s ease;
+}
+.main-content.sidebar-open {
+  margin-left: var(--sidebar-open);
+}
+.main-content.sidebar-closed {
+  margin-left: var(--sidebar-closed);
+}
+
+/* Section underline used under every heading */
+.main-content hr {
+  width: 80%;
+  max-width: 400px;
+}
+
 /* DARK MODE */
 
 /* #dark {
@@ -17,11 +46,16 @@
   } */
 
 /* ======================= */
-@media (max-width: 600px) {
+@media (max-width: 767.98px) {
+  .main-content.sidebar-open,
+  .main-content.sidebar-closed {
+    margin-left: 0;
+    padding-top: var(--mobile-nav-height); /* room for the fixed top bar */
+  }
   .footer {
-    margin: 0;
-    padding: 0;
-    margin-top: 20px;
-    margin-bottom: 20px;
+    margin: 20px 0;
+  }
+  .footer h4 {
+    font-size: 1.1rem;
   }
 }

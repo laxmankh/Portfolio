@@ -1,20 +1,21 @@
-.sidebar-section {
-  display: flex;
-  background-color: black;
-}
 .sidebar {
-  height: 100vh;
-  background-color: #1e1e2c;
-  width: 90px;
   position: fixed;
+  top: 0;
+  left: 0;
+  height: 100vh;
+  width: var(--sidebar-closed);
+  background-color: #1e1e2c;
+  overflow-y: auto; /* menu stays reachable on short laptop screens */
+  overflow-x: hidden;
+  z-index: 1000;
+  transition: width 0.3s ease;
 }
 .sidebar-toggle {
-  width: 200px;
+  width: var(--sidebar-open);
 }
 .sidebar-toggle-icons {
   display: flex;
-  align-items: right;
-  justify-content: right;
+  justify-content: flex-end;
   cursor: pointer;
 }
 .sidebar-toggle-icons p svg {
@@ -22,8 +23,8 @@
   color: white;
   margin-top: 30px;
 }
-/* ==== MOBILE VIEW ========== */
-@media (max-width: 600px) {
+/* ==== MOBILE / SMALL TABLET: top MobileNav is used instead ==== */
+@media (max-width: 767.98px) {
   .sidebar {
     display: none;
   }
