@@ -43,7 +43,7 @@ const Projects = () => {
                   </div>
                   <a
                     className="ad-btn"
-                    href="https://bookstore-web-app-delta.vercel.app/"
+                    href="https://book-store-frontend-kappa-sage.vercel.app/"
                   >
                     View
                   </a>
