@@ -2,7 +2,7 @@ import React from "react";
 import "./About.css";
 import Jump from "react-reveal/Jump";
 import Spin from "react-reveal/Spin";
-import myimages from "../../public/images/lakhan_ima.jpg";
+import myimages from "../../public/images/About_Me.jpg";
 const About = () => {
   return (
     <>
@@ -18,23 +18,22 @@ const About = () => {
               <h1>About me</h1>
               <div className="about-text">
                 <h5>
-                  {" "}
-                  {/* As an IT Engineer, I specialize in creating visually appealing
-                  and intuitive user experiences with a good foundation in web
-                  technologies. I excel at building responsive websites and
-                  applications, continuously exploring new technologies like
-                  React.js, Bootstrap, Tailwind, Node.js, Express.js, and
-                  MongoDB. With internship experience at The Spark Foundation,
-                  Internpe, Oasis Infobyte, and Celebal Summer Internship
-                  focusing on React.js, my goal is to craft websites that are
-                  both visually appealing and user-friendly. Let's connect to
-                  drive your web development projects to success. */}
-                  Motivated IT Engineer with a good foundation in data
-                  structures, algorithms, and software development, eager to
-                  drive impactful projects and tackle real-world challenges in a
-                  growth-focused organization. Ready to deliver value through
-                  innovation, collaboration, and continuous learning to
-                  contribute meaningfully from day one.
+                I'm an Associate Software Engineer at Coditation, Pune, with around 2 years of experience, including my internship. I have experience in Python development, SQL, AWS, and data analytics. I enjoy building full-stack applications, working with large datasets, and developing data-driven solutions to solve real-world problems.
+
+
+                </h5>
+                <h5>
+                  I&apos;ve worked on projects across the Logistics,
+                  Transportation, and Energy domains, where I have handled
+                  large datasets, built data processing workflows, and
+                  developed data-driven solutions.
+                </h5>
+                <h5>
+                  I&apos;m passionate about solving real-world problems through
+                  technology, continuously improving my technical skills, and
+                  building scalable and efficient solutions. I enjoy exploring
+                  new technologies, particularly in Data Engineering,
+                  Analytics, and AI-driven applications.
                 </h5>
               </div>
             </Jump>

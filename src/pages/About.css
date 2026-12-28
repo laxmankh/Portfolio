@@ -15,6 +15,7 @@
   max-width: 380px;
   aspect-ratio: 1 / 1; /* always a circle, never stretched */
   object-fit: cover;
+  object-position: center 12%; /* keep the face in the circle (tall photo) */
 }
 
 .about-content {
@@ -33,6 +34,10 @@
 .about-content .about-text {
   text-align: justify;
   padding: 20px;
+}
+.about-content .about-text h5 {
+  margin-bottom: 14px; /* space between paragraphs */
+  line-height: 1.5;
 }
 
 /* ======== DARK MODE ========= */

@@ -31,8 +31,8 @@ const Home = () => {
                   options={{
                     strings: [
                       "Laxman Khandagale!",
-                      "React Developer",
-                      "MERN Stack Developer",
+                      "Python Developer!",
+                      "Software Engineer!",
                     ],
                     autoStart: true,
                     loop: true,

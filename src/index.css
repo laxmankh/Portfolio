@@ -52,10 +52,4 @@ img {
     margin-left: 0;
     padding-top: var(--mobile-nav-height); /* room for the fixed top bar */
   }
-  .footer {
-    margin: 20px 0;
-  }
-  .footer h4 {
-    font-size: 1.1rem;
-  }
 }

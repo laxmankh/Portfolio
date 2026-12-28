@@ -24,6 +24,16 @@
   color: #1e1e2c78;
 }
 
+.work-exp .work-points {
+  margin: 12px 0 0;
+  padding-left: 18px;
+}
+.work-exp .work-points li {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  margin-bottom: 6px;
+}
+
 /* ===== DARK MODE ========== */
 /* #dark .work {
   background-color: #643a6b;
