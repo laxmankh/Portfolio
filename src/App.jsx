@@ -9,7 +9,6 @@ import Projects from "./pages/Projects";
 import Tech from "./pages/Tech";
 import WorkExp from "./pages/WorkExp";
 import ScrollToTop from "react-scroll-to-top";
-import Tada from "react-reveal/Tada";
 
 function App() {
   // Sidebar starts open on large screens, collapsed on small laptops/tablets.
@@ -37,11 +36,6 @@ function App() {
           <WorkExp />
           <Contact />
         </div>
-        <Tada>
-          <div className="footer py-3">
-            <h4 className="text-center">Made By 😍 Laxman 2024</h4>
-          </div>
-        </Tada>
       </main>
 
       <ScrollToTop
